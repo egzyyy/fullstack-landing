@@ -1,0 +1,26 @@
+﻿resources/js/components/landing/News.tsx(4,21): error TS7031: Binding element 'date' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,27): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,34): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,41): error TS7031: Binding element 'category' implicitly has an 'any' type.
+resources/js/components/landing/NutritionServices.tsx(3,57): error TS2305: Module '"lucide-react"' has no exported member 'Balance'.
+resources/js/components/landing/Programs.tsx(5,24): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,31): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,44): error TS7031: Binding element 'instructor' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,56): error TS7031: Binding element 'price' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,63): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,70): error TS7031: Binding element 'rating' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,84): error TS7031: Binding element 'Icon' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,90): error TS7031: Binding element 'colorClass' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,24): error TS7031: Binding element 'name' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,30): error TS7031: Binding element 'subject' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,39): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,46): error TS7031: Binding element 'delay' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,22): error TS7031: Binding element 'date' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,28): error TS7031: Binding element 'time' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,34): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,41): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,54): error TS7031: Binding element 'isOpen' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,62): error TS7031: Binding element 'onClick' implicitly has an 'any' type.
+resources/js/components/Navbar.tsx(6,21): error TS7006: Parameter 'path' implicitly has an 'any' type.
+resources/js/main.tsx(5,21): error TS2345: Argument of type 'HTMLElement | null' is not assignable to parameter of type 'Container'.
+  Type 'null' is not assignable to type 'Container'.

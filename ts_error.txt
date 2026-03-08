@@ -1,0 +1,99 @@
+resources/js/App.tsx(2,20): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './pages/IHadir.js'?
+resources/js/App.tsx(3,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './pages/AssessHub.js'?
+resources/js/App.tsx(4,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './pages/Nutrition.js'?
+resources/js/App.tsx(5,20): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/Navbar.js'?
+resources/js/App.tsx(6,20): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/Footer.js'?
+resources/js/components/landing/About.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/AboutSystem.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/AboutSystem.tsx(5,30): error TS7031: Binding element 'Icon' implicitly has an 'any' type.
+resources/js/components/landing/AboutSystem.tsx(5,36): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/AboutSystem.tsx(5,43): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/AboutSystem.tsx(5,56): error TS7031: Binding element 'colorClass' implicitly has an 'any' type.
+resources/js/components/landing/AboutSystem.tsx(5,68): error TS7031: Binding element 'delay' implicitly has an 'any' type.
+resources/js/components/landing/FAQ.tsx(2,41): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/Hero.tsx(2,41): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/Hero.tsx(105,21): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(106,30): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(159,18): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(159,43): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(160,51): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(161,18): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(161,43): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(165,18): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(175,62): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(185,62): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(195,62): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(211,26): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/Hero.tsx(212,26): error TS18048: 'currentEvent' is possibly 'undefined'.
+resources/js/components/landing/HowItWorks.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/HowItWorks.tsx(5,21): error TS7031: Binding element 'number' implicitly has an 'any' type.
+resources/js/components/landing/HowItWorks.tsx(5,35): error TS7031: Binding element 'Icon' implicitly has an 'any' type.
+resources/js/components/landing/HowItWorks.tsx(5,41): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/HowItWorks.tsx(5,48): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/HowItWorks.tsx(5,61): error TS7031: Binding element 'delay' implicitly has an 'any' type.
+resources/js/components/landing/index.ts(2,24): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Navbar.js'?
+resources/js/components/landing/index.ts(3,22): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Hero.js'?
+resources/js/components/landing/index.ts(4,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './About.js'?
+resources/js/components/landing/index.ts(5,29): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './AboutSystem.js'?
+resources/js/components/landing/index.ts(6,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Contact.js'?
+resources/js/components/landing/index.ts(7,21): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './FAQ.js'?
+resources/js/components/landing/index.ts(8,24): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Footer.js'?
+resources/js/components/landing/index.ts(9,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './HowItWorks.js'?
+resources/js/components/landing/index.ts(10,22): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './News.js'?
+resources/js/components/landing/index.ts(11,26): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Programs.js'?
+resources/js/components/landing/index.ts(12,26): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Teachers.js'?
+resources/js/components/landing/index.ts(13,30): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './Testimonials.js'?
+resources/js/components/landing/index.ts(14,32): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './UpcomingEvents.js'?
+resources/js/components/landing/index.ts(15,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './WhoIsItFor.js'?
+resources/js/components/landing/Navbar.tsx(3,41): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/Navbar.tsx(5,18): error TS2307: Cannot find module '../../assets/i_hadir_logo2.png' or its corresponding type declarations.
+resources/js/components/landing/News.tsx(4,21): error TS7031: Binding element 'date' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,27): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,34): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/News.tsx(4,41): error TS7031: Binding element 'category' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/Programs.tsx(5,24): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,31): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,44): error TS7031: Binding element 'instructor' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,56): error TS7031: Binding element 'price' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,63): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,70): error TS7031: Binding element 'rating' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,84): error TS7031: Binding element 'Icon' implicitly has an 'any' type.
+resources/js/components/landing/Programs.tsx(5,90): error TS7031: Binding element 'colorClass' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/Teachers.tsx(4,24): error TS7031: Binding element 'name' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,30): error TS7031: Binding element 'subject' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,39): error TS7031: Binding element 'image' implicitly has an 'any' type.
+resources/js/components/landing/Teachers.tsx(4,46): error TS7031: Binding element 'delay' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/UpcomingEvents.tsx(5,22): error TS7031: Binding element 'date' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,28): error TS7031: Binding element 'time' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,34): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,41): error TS7031: Binding element 'description' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,54): error TS7031: Binding element 'isOpen' implicitly has an 'any' type.
+resources/js/components/landing/UpcomingEvents.tsx(5,62): error TS7031: Binding element 'onClick' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(2,24): error TS2307: Cannot find module 'motion/react' or its corresponding type declarations.
+resources/js/components/landing/WhoIsItFor.tsx(5,21): error TS7031: Binding element 'title' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(5,34): error TS7031: Binding element 'Icon' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(5,40): error TS7031: Binding element 'colorClass' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(5,52): error TS7031: Binding element 'features' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(5,62): error TS7031: Binding element 'delay' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(22,24): error TS7006: Parameter 'feature' implicitly has an 'any' type.
+resources/js/components/landing/WhoIsItFor.tsx(22,33): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+resources/js/components/Navbar.tsx(6,21): error TS7006: Parameter 'path' implicitly has an 'any' type.
+resources/js/main.tsx(5,21): error TS2345: Argument of type 'HTMLElement | null' is not assignable to parameter of type 'Container'.
+  Type 'null' is not assignable to type 'Container'.
+resources/js/pages/AssessHub.tsx(3,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../components/HeroSection.js'?
+resources/js/pages/AssessHub.tsx(4,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../components/ServiceCard.js'?
+resources/js/pages/AssessHub.tsx(11,33): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+resources/js/pages/IHadir.tsx(2,24): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/Navbar.js'?
+resources/js/pages/IHadir.tsx(3,22): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/Hero.js'?
+resources/js/pages/IHadir.tsx(4,29): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/AboutSystem.js'?
+resources/js/pages/IHadir.tsx(5,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/HowItWorks.js'?
+resources/js/pages/IHadir.tsx(6,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/WhoIsItFor.js'?
+resources/js/pages/IHadir.tsx(7,21): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/FAQ.js'?
+resources/js/pages/IHadir.tsx(8,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/Contact.js'?
+resources/js/pages/IHadir.tsx(9,24): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../Components/landing/Footer.js'?
+resources/js/pages/Nutrition.tsx(3,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../components/HeroSection.js'?
+resources/js/pages/Nutrition.tsx(4,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../components/ServiceCard.js'?
+resources/js/pages/Nutrition.tsx(11,33): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
