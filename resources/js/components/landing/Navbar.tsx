@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown, Home } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Link } from 'react-router-dom';
-import logo from '../../assets/i_hadir_logo2.png';
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -92,14 +91,13 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
           
-          {/* Logo Section with breathing animation */}
           <motion.div 
             className="flex-shrink-0 flex items-center cursor-pointer py-2"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-             <img src={logo} alt="I-HADIR Logo" className="h-24 w-auto object-contain" />
+             <span className="text-2xl font-black text-[#1c3068] tracking-tight">MultiSystem<span className="text-[#c53336]">Hub</span></span>
           </motion.div>
 
           {/* Desktop Menu with staggered entrance */}

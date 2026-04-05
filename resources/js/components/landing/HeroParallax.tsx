@@ -66,8 +66,6 @@ export const HeroParallax = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 1.0 }}
             >
-              I-HADIR:
-              <br />
               <span className="text-[#1c3068]">Smart Attendance</span>
               <br />
               <span className="bg-gradient-to-r from-[#c53336] to-[#e85d5d] bg-clip-text text-transparent">
